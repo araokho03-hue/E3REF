@@ -1,0 +1,6 @@
+{
+  "name": "اعرف – E3REF",
+  "description": "وجّه كاميرتك... واكتشف أسرار العالم! تطبيق ذكي للتعرّف البصري على الأشياء والنصوص بالذكاء الاصطناعي مع مراجع موثوقة ومساعد تفاعلي وسحابة لحفظ الاكتشافات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

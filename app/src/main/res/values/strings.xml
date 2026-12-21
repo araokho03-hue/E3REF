@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">اعرف – E3REF</string>
+    <string name="app_slogan">وجّه كاميرتك... واكتشف أسرار العالم!</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_camera">الكاميرا</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">حسابي</string>
+    <string name="ai_firebase_notice_title">وضع المعاينة التجريبية</string>
+    <string name="ai_firebase_notice_body">النتائج المعروضة حالياً بيانات تجريبية منظّمة لأن التحليل المباشر عبر Gemini يتطلب تفعيل Firebase.</string>
+    <string name="action_open_camera">افتح الكاميرا وابدأ الاكتشاف</string>
+    <string name="action_pick_gallery">اختر صورة من المعرض</string>
+    <string name="action_quick_ocr">مسح وقراءة نص</string>
+    <string name="section_trending">اقتراحات وأشياء شائعة</string>
+    <string name="section_recent">الاكتشافات الأخيرة</string>
+    <string name="camera_permission_title">الوصول إلى الكاميرا</string>
+    <string name="camera_permission_body">يحتاج تطبيق اعرف إلى إذن الكاميرا لتصوير الأشياء والنصوص وتحليلها مباشرة. يمكنك أيضاً اختيار صورة من المعرض دون أي إذن.</string>
+    <string name="camera_permission_grant">السماح بالكاميرا</string>
+    <string name="mode_object">تعرّف ذكي</string>
+    <string name="mode_ocr">قراءة نص OCR</string>
+    <string name="share_chooser_title">مشاركة الاكتشاف عبر</string>
+</resources>
